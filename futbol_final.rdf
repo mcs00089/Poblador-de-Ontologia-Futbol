@@ -1,0 +1,1389 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:fut="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:swrl="http://www.w3.org/2003/11/swrl#"
+   xmlns:swrla="http://swrl.stanford.edu/ontologies/3.3/swrla.owl#"
+>
+  <rdf:Description rdf:about="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#GolMessi">
+    <rdf:type rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Gol"/>
+    <fut:tieneMarcador rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Messi</fut:tieneMarcador>
+    <fut:esMarcadoPor rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Messi"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ndb3bf5b2d9ec492ab5d3f41dda63eeec">
+    <swrla:isRuleEnabled rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</swrla:isRuleEnabled>
+    <rdfs:comment></rdfs:comment>
+    <rdfs:label>JuegaContra-2</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+    <swrl:body rdf:nodeID="N62da2a16a3424576b37af096c87de1d2"/>
+    <swrl:head rdf:nodeID="Nf1d517b9e4bd4368abb9b157abb22ce9"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N72bce72546c242048a74dee6dc314156">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+    <rdf:first rdf:nodeID="N5e6021598fcd4c428159a3ddb841f429"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nbf4b1deede1147199f37e1a7c1e6462d">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#tienePosicion"/>
+    <swrl:argument1 rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2/j"/>
+    <swrl:argument2 rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2/p"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N44c5fb1794024a1792673e002c85ceec">
+    <swrla:isRuleEnabled rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</swrla:isRuleEnabled>
+    <rdfs:comment></rdfs:comment>
+    <rdfs:label>asiste1</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+    <swrl:body rdf:nodeID="N315978ae37364c2b986d2394ac7bd804"/>
+    <swrl:head rdf:nodeID="Ndce0cc4302d04eb8b6f6996778e0f88e"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#participaEn">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+    <owl:inverseOf rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#tieneParticipante"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Equipo"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Competicion"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N96a0227d64374198b1247452635bd4ac">
+    <swrla:isRuleEnabled rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</swrla:isRuleEnabled>
+    <rdfs:comment></rdfs:comment>
+    <rdfs:label>arbitra2</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+    <swrl:body rdf:nodeID="N9657ca3359df41b7acc38414cee8f3bb"/>
+    <swrl:head rdf:nodeID="N87cd3d4919214b98b8f53b3d5011f1f8"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N4a643827a46e46b6861d11794791d998">
+    <swrla:isRuleEnabled rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</swrla:isRuleEnabled>
+    <rdfs:comment></rdfs:comment>
+    <rdfs:label>tarjeta2</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+    <swrl:body rdf:nodeID="Nabc1510c27274d0fae0008dd750893e9"/>
+    <swrl:head rdf:nodeID="N3f698597a79347c0ad31e63d6b91707f"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Persona">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#asiste">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#InverseFunctionalProperty"/>
+    <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+    <owl:inverseOf rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#esAsistidoPor"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Jugador"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Asistencia"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N4518b786200f46488c247e9332e80ad0">
+    <swrla:isRuleEnabled rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</swrla:isRuleEnabled>
+    <rdfs:comment></rdfs:comment>
+    <rdfs:label>marca2</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+    <swrl:body rdf:nodeID="N14baf0d0ffb84404b3b7d45388b632a7"/>
+    <swrl:head rdf:nodeID="Nfe34d5d48899432bb1fc59d175b56b75"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Equipo">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N04d5281336534579a55d68988da03f04">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#clasificaA"/>
+    <swrl:argument1 rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2/ec"/>
+    <swrl:argument2 rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2/e"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N5fa5a2fffcf14666b00337045db1aa1f">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+    <rdf:first rdf:nodeID="Nb08407c556174750bc907a4055a0c397"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#esDirigidoPor">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#InverseFunctionalProperty"/>
+    <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Equipo"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Entrenador"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nba69b8949ac4484aa77e0cdb145a46a9">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#marca"/>
+    <swrl:argument1 rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2/j"/>
+    <swrl:argument2 rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2/g"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nfe34d5d48899432bb1fc59d175b56b75">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+    <rdf:first rdf:nodeID="Nba69b8949ac4484aa77e0cdb145a46a9"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#albergaPartido">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#InverseFunctionalProperty"/>
+    <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+    <owl:inverseOf rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#seDisputaEn"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Estadio"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Partido"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N95a6c8b7bf534014993e6081b8a024ef">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+    <rdf:first rdf:nodeID="N3fa6fb01a88947b69bd79f4be2c3d257"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Copa">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Competicion"/>
+    <owl:disjointWith rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Liga"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N24425874cb6941bca4f23eaf805f0b7a">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#arbitra"/>
+    <swrl:argument1 rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2/a"/>
+    <swrl:argument2 rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2/p"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Na1837a3dd1b049809eb897164b64b509">
+    <swrla:isRuleEnabled rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</swrla:isRuleEnabled>
+    <rdfs:comment></rdfs:comment>
+    <rdfs:label>marca1</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+    <swrl:body rdf:nodeID="Na02b8c9f06a843b09ff0c26c76c397dc"/>
+    <swrl:head rdf:nodeID="N8291eee0acfc40f78a4bccc7a1063332"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N2573515ea0964ee8b1da36bf7e551b84">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#esDirigidoPor"/>
+    <swrl:argument1 rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2/eq"/>
+    <swrl:argument2 rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2/ent"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ndce0cc4302d04eb8b6f6996778e0f88e">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+    <rdf:first rdf:nodeID="Ne5b7d36a098646fc80f8215a06897498"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ne3c46ab92de1401983dbd7008c2fdb2b">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+    <rdf:first rdf:nodeID="Nef03b603764a41998524e3b942e1e0b8"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Delantero">
+    <rdf:type rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Posicion"/>
+    <fut:esPosicionDe rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Messi"/>
+    <fut:tieneTipoPosicion rdf:datatype="http://www.w3.org/2001/XMLSchema#string">delantero</fut:tieneTipoPosicion>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ne9f883f80fd747f0affdc53b31818b06">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+    <rdf:first rdf:nodeID="N6b6c1e2b63b74a33905a13b1e294c23d"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N5c5dbd3733a943d4ba88ebf768f7b0b0">
+    <rdf:first rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Tarjeta"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#esAsistidoPor">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#InverseFunctionalProperty"/>
+    <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Asistencia"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Jugador"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N5dff0ae9275947e1b9de9e5505fa79dd">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#esRecibidaPor"/>
+    <swrl:argument1 rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2/t"/>
+    <swrl:argument2 rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2/j"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Mbappe">
+    <rdf:type rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Jugador"/>
+    <fut:juegaEn rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Real_Madrid"/>
+    <fut:tieneDorsal rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">10</fut:tieneDorsal>
+    <fut:tieneFechaNacimiento rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">1996-12-17T15:30:00</fut:tieneFechaNacimiento>
+    <fut:tieneNacionalidad rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Francia</fut:tieneNacionalidad>
+    <fut:tieneNombre rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Kylian Mbappe</fut:tieneNombre>
+    <fut:marca rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#GolMbappe"/>
+    <fut:recibeTarjeta rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Amarilla_Mbappe"/>
+    <fut:tienePosicion rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Delantero"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Roja_Ramos">
+    <rdf:type rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Tarjeta"/>
+    <fut:tieneJugadorRecibeTarjeta rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Sergio Ramos</fut:tieneJugadorRecibeTarjeta>
+    <fut:tieneTipoTarjeta rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Roja</fut:tieneTipoTarjeta>
+    <fut:esRecibidaPor rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Sergio_Ramos"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nefa98642180c4a83b75432be91127aa5">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#juegaEn"/>
+    <swrl:argument1 rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2/j"/>
+    <swrl:argument2 rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2/e"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Barsa_Madrid">
+    <rdf:type rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Partido"/>
+    <fut:tieneFechaPartido rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2025-12-17T15:30:00</fut:tieneFechaPartido>
+    <fut:tieneJornada rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">20</fut:tieneJornada>
+    <fut:tieneMarcadorLocal rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</fut:tieneMarcadorLocal>
+    <fut:tieneMarcadorVisitante rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</fut:tieneMarcadorVisitante>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#tieneMarcador">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Gol"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N1a4c61a288d84822b31e89f798290619">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#esAsistidoPor"/>
+    <swrl:argument1 rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2/a"/>
+    <swrl:argument2 rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2/j"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Madrid_Barsa">
+    <rdf:type rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Partido"/>
+    <fut:tieneFechaPartido rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2023-12-17T15:30:00</fut:tieneFechaPartido>
+    <fut:tieneJornada rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">6</fut:tieneJornada>
+    <fut:tieneMarcadorLocal rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</fut:tieneMarcadorLocal>
+    <fut:tieneMarcadorVisitante rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</fut:tieneMarcadorVisitante>
+    <fut:seDisputaEn rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Santiago_Bernabeu"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N0001e17f30244ea887d254d6e2b57966">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#juegaContra"/>
+    <swrl:argument1 rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2/d"/>
+    <swrl:argument2 rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2/e"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#ocurreEn">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#tieneNombreCompeticion">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Competicion"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Entrada_Clasi_Madrid">
+    <rdf:type rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#EntradaClasificacion"/>
+    <fut:clasificaA rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Real_Madrid"/>
+    <fut:perteneceA rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Clasificacion_Liga"/>
+    <fut:tieneDiferenciaGoles rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">25</fut:tieneDiferenciaGoles>
+    <fut:tieneGolesAFavor rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">80</fut:tieneGolesAFavor>
+    <fut:tieneGolesEnContra rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">45</fut:tieneGolesEnContra>
+    <fut:tienePartidosEmpatados rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</fut:tienePartidosEmpatados>
+    <fut:tienePartidosGanados rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">25</fut:tienePartidosGanados>
+    <fut:tienePartidosJugados rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">34</fut:tienePartidosJugados>
+    <fut:tienePartidosPerdidos rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">7</fut:tienePartidosPerdidos>
+    <fut:tienePuntos rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">80</fut:tienePuntos>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#tienePartidosPerdidos">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#EntradaClasificacion"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#int"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#tienePosicion">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Jugador"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Posicion"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#tieneCiudadSede">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Equipo"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#juegaPartido">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Equipo"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Partido"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N545c8039b5c64453a33c0407900b8325">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+    <rdf:first rdf:nodeID="Nb4837df6f79a4cfa88776224c89e0617"/>
+    <rdf:rest rdf:nodeID="Nbe2778c3cf224788802925f7746d41e9"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#perteneceA">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#EntradaClasificacion"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Clasificacion"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N14baf0d0ffb84404b3b7d45388b632a7">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+    <rdf:first rdf:nodeID="N919d8d23e9764463bd67aa1c09201df4"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nb08407c556174750bc907a4055a0c397">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#participaEn"/>
+    <swrl:argument1 rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2/e"/>
+    <swrl:argument2 rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2/c"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ncf97709dc874424aa953a8af5ee2df4a">
+    <swrla:isRuleEnabled rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</swrla:isRuleEnabled>
+    <rdfs:comment></rdfs:comment>
+    <rdfs:label>posicion</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+    <swrl:body rdf:nodeID="Nb392130730154347ac73273dc29106df"/>
+    <swrl:head rdf:nodeID="Ne3c46ab92de1401983dbd7008c2fdb2b"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N9657ca3359df41b7acc38414cee8f3bb">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+    <rdf:first rdf:nodeID="N6b77caf73a6c42f7b739401f4028cf4a"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Sergio_Ramos">
+    <rdf:type rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Jugador"/>
+    <fut:tieneDorsal rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</fut:tieneDorsal>
+    <fut:tieneFechaNacimiento rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">1986-12-17T15:30:00</fut:tieneFechaNacimiento>
+    <fut:tieneNacionalidad rdf:datatype="http://www.w3.org/2001/XMLSchema#string">España</fut:tieneNacionalidad>
+    <fut:tieneNombre rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Sergio Ramos</fut:tieneNombre>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Tarjeta+">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Copa_del_rey">
+    <rdf:type rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Copa"/>
+    <fut:tieneNombreCompeticion rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Copa del Rey</fut:tieneNombreCompeticion>
+    <fut:tieneNumEquipos rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">64</fut:tieneNumEquipos>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N5f18973ad3dc4b6a8a1e00ed4b092b9b">
+    <swrla:isRuleEnabled rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</swrla:isRuleEnabled>
+    <rdfs:comment></rdfs:comment>
+    <rdfs:label>JuegaContra</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+    <swrl:body rdf:nodeID="N545c8039b5c64453a33c0407900b8325"/>
+    <swrl:head rdf:nodeID="Na7cd5e446f9846a596dfbcd4f9466d91"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Messi">
+    <rdf:type rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Jugador"/>
+    <fut:tieneDorsal rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">10</fut:tieneDorsal>
+    <fut:tieneFechaNacimiento rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">1987-12-17T15:30:00</fut:tieneFechaNacimiento>
+    <fut:tieneNacionalidad rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Argentina</fut:tieneNacionalidad>
+    <fut:tieneNombre rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Lionel Messi</fut:tieneNombre>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nabc1510c27274d0fae0008dd750893e9">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+    <rdf:first rdf:nodeID="N5dff0ae9275947e1b9de9e5505fa79dd"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Iniesta">
+    <rdf:type rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Jugador"/>
+    <fut:asiste rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Asis_Iniesta"/>
+    <fut:juegaEn rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Barcelona"/>
+    <fut:tieneDorsal rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">8</fut:tieneDorsal>
+    <fut:tieneFechaNacimiento rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">1987-12-17T15:30:00</fut:tieneFechaNacimiento>
+    <fut:tieneNacionalidad rdf:datatype="http://www.w3.org/2001/XMLSchema#string">España</fut:tieneNacionalidad>
+    <fut:tieneNombre rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Andres Iniesta</fut:tieneNombre>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Na02b8c9f06a843b09ff0c26c76c397dc">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+    <rdf:first rdf:nodeID="N8110698dd946480e85e3d011cc7d9670"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#tieneFechaFundacion">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Equipo"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#seDisputaEn">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Partido"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Estadio"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Resultado">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N5a342935d4e24788b98f119e24823ea9">
+    <rdf:first rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Competicion"/>
+    <rdf:rest rdf:nodeID="N75a55593be334354a526412e9a0311c6"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N2fba7ac635874238be3ab5d3c1952dc6">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#tienePosicion"/>
+    <swrl:argument1 rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2/j"/>
+    <swrl:argument2 rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2/p"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#tieneMarcadorLocal">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Partido"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#int"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N71ef27c6cb704a08bb78b0594940b9bc">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#enfrenta"/>
+    <swrl:argument1 rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2/p"/>
+    <swrl:argument2 rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2/d"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N0b064a6259f14f07ba7b3519ab851a3f">
+    <swrla:isRuleEnabled rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</swrla:isRuleEnabled>
+    <rdfs:comment></rdfs:comment>
+    <rdfs:label>entrenador2</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+    <swrl:body rdf:nodeID="Nac2f0b3bb0a144faaa57c93c3bb1418b"/>
+    <swrl:head rdf:nodeID="N805427ae91174fe6ba9ac289eb89bda7"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N99efd05a42b94b84aef956937ec9e097">
+    <swrla:isRuleEnabled rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</swrla:isRuleEnabled>
+    <rdfs:comment></rdfs:comment>
+    <rdfs:label>tarjeta</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+    <swrl:body rdf:nodeID="Ne5d8f0ec92b343fea769589816a5aea8"/>
+    <swrl:head rdf:nodeID="N5a0afbd539f54a179cc463e0e59476ae"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Alejandro_Quintero">
+    <rdf:type rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Arbitro"/>
+    <fut:arbitra rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Barsa_Madrid"/>
+    <fut:tieneFechaNacimiento rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">1977-12-17T15:30:00</fut:tieneFechaNacimiento>
+    <fut:tieneNacionalidad rdf:datatype="http://www.w3.org/2001/XMLSchema#string">España</fut:tieneNacionalidad>
+    <fut:tieneNombre rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Alejandro Quintero</fut:tieneNombre>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#juegaEn">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+    <owl:inverseOf rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#tieneJugador"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Jugador"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Equipo"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N5ee6013996e244669dabf164c18c84d9">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+    <owl:members rdf:nodeID="Nc487d94d6ce74dc5b3234dcdbc5124ab"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N1618701565cd423ea55249f992280b0a">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+    <rdf:first rdf:nodeID="N84a698a76fe740c7ba3a6c4ba82187ed"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N5ae9175eb3ed4a0ea813ee6ebde8d7aa">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+    <rdf:first rdf:nodeID="N2c62294f6e584a02ac882b536ede171b"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nde70f4cea9b142539a0c128cc60b70d7">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#esMarcadoPor"/>
+    <swrl:argument1 rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2/g"/>
+    <swrl:argument2 rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2/j"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Entrenador">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Persona"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#esRecibidaPor">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Tarjeta"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Jugador"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Real_Federacion_española">
+    <rdf:type rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Competicion"/>
+    <fut:tieneNombreCompeticion rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Real Federacion Española de Futbol</fut:tieneNombreCompeticion>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N49ce29893abf438191ed893a9ea1a22b">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+    <rdf:first rdf:nodeID="N83cdd944ec02447e80bd255f8ee43722"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#enfrenta">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Partido"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Equipo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#juegaContra">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#SymmetricProperty"/>
+    <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Equipo"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Equipo"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N805427ae91174fe6ba9ac289eb89bda7">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+    <rdf:first rdf:nodeID="Necc522bc83bf49cb844dc16ea0f36005"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N36afb61397c84e4fb7d3795be11f4956">
+    <swrla:isRuleEnabled rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</swrla:isRuleEnabled>
+    <rdfs:comment></rdfs:comment>
+    <rdfs:label>entrenador</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+    <swrl:body rdf:nodeID="N05ca1e8ac63e47cf977b1870b3ae9954"/>
+    <swrl:head rdf:nodeID="Nf791b1409d54441983c007050059efad"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Temporada_25/26">
+    <rdf:type rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Temporada"/>
+    <fut:tieneAñoFin rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-05-17T15:30:00</fut:tieneAñoFin>
+    <fut:tieneAñoInicio rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2025-08-20T15:30:00</fut:tieneAñoInicio>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N9f782dc2fe074ea39110aaaff151731f">
+    <swrla:isRuleEnabled rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</swrla:isRuleEnabled>
+    <rdfs:comment></rdfs:comment>
+    <rdfs:label>GanaCompeticion</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+    <swrl:body rdf:nodeID="N2373e78ce2ab4ee1b607fb5b6c0d0ddc"/>
+    <swrl:head rdf:nodeID="N5fa5a2fffcf14666b00337045db1aa1f"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N831dde6b4bd24a3daaa45e4c687af9f3">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+    <rdf:first rdf:nodeID="N54b8d0765ff14b688d8bdf128dd6a417"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nac2f0b3bb0a144faaa57c93c3bb1418b">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+    <rdf:first rdf:nodeID="Nc9cc462dc8704535bd3108fa09ba260a"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#clasificacionEsDe">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Clasificacion"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Competicion"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nb7fdd141f68a4ff8be3ae517a6f0e2b0">
+    <swrla:isRuleEnabled rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</swrla:isRuleEnabled>
+    <rdfs:comment></rdfs:comment>
+    <rdfs:label>juegaEn</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+    <swrl:body rdf:nodeID="N95a6c8b7bf534014993e6081b8a024ef"/>
+    <swrl:head rdf:nodeID="Ne7f539277a0e45dfbcd91b386b62eb2d"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Asistencia">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#EventoPartido"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N54b8d0765ff14b688d8bdf128dd6a417">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DifferentIndividualsAtom"/>
+    <swrl:argument1 rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2/e"/>
+    <swrl:argument2 rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2/d"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N8b0331768ece4d61a0c4a7abf6bb8a4c">
+    <rdf:first rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Temporada"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Posicion">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#tieneNombreEquipo">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Equipo"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N9785269e1d6444a1badfbacea7416106">
+    <swrla:isRuleEnabled rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</swrla:isRuleEnabled>
+    <rdfs:comment></rdfs:comment>
+    <rdfs:label>DisputaEn</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+    <swrl:body rdf:nodeID="N72bce72546c242048a74dee6dc314156"/>
+    <swrl:head rdf:nodeID="N5ae9175eb3ed4a0ea813ee6ebde8d7aa"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N83cdd944ec02447e80bd255f8ee43722">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#esPosicionDe"/>
+    <swrl:argument1 rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2/p"/>
+    <swrl:argument2 rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2/j"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#tienePartidosJugados">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#EntradaClasificacion"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#int"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2/g">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nf791b1409d54441983c007050059efad">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+    <rdf:first rdf:nodeID="N2573515ea0964ee8b1da36bf7e551b84"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N8291eee0acfc40f78a4bccc7a1063332">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+    <rdf:first rdf:nodeID="Nde70f4cea9b142539a0c128cc60b70d7"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#tieneCapacidad">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Estadio"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#int"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#tieneTipoPosicion">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Posicion"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N32a9a1d27d2346a3a1db3a30f09c3230">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#clasificacionEsDe"/>
+    <swrl:argument1 rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2/c"/>
+    <swrl:argument2 rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2/comp"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#tieneNombre">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Persona"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#tieneFechaNacimiento">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Persona"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#tienePuntos">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#EntradaClasificacion"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#int"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nb4837df6f79a4cfa88776224c89e0617">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#enfrenta"/>
+    <swrl:argument1 rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2/p"/>
+    <swrl:argument2 rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2/e"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#tieneDiferenciaGoles">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#EntradaClasificacion"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#int"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N1fc081921e8748b2923d8a315eba22a1">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+    <rdf:first rdf:nodeID="Nefa98642180c4a83b75432be91127aa5"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Neea78afa785a4b82ba72b0703d3b528c">
+    <swrla:isRuleEnabled rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</swrla:isRuleEnabled>
+    <rdfs:comment></rdfs:comment>
+    <rdfs:label>posicion2</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+    <swrl:body rdf:nodeID="N49ce29893abf438191ed893a9ea1a22b"/>
+    <swrl:head rdf:nodeID="Nd097db8ef77e4f97842f96f0245293c7"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N072ebbda953b4a679053a46294881404">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+    <rdf:first rdf:nodeID="N472315df4f0a4baf88d29cb82c4f6bae"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#tieneGolesEnContra">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#EntradaClasificacion"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#int"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ne7f539277a0e45dfbcd91b386b62eb2d">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+    <rdf:first rdf:nodeID="Na1c678d325b44b6daeb26b9833f456bc"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Santiago_Bernabeu">
+    <rdf:type rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Estadio"/>
+    <fut:tieneCapacidad rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">84000</fut:tieneCapacidad>
+    <fut:tieneCiudad rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Madrid</fut:tieneCiudad>
+    <fut:tieneNombreEstadio rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Santiago Bernabeu</fut:tieneNombreEstadio>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#tieneParticipante">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#InverseFunctionalProperty"/>
+    <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Competicion"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Equipo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#esMarcadoPor">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#InverseFunctionalProperty"/>
+    <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+    <owl:inverseOf rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#marca"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Gol"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Jugador"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Estadio">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#esArbitradoPor">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#InverseFunctionalProperty"/>
+    <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Partido"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Arbitro"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Temporada_23/24">
+    <rdf:type rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Temporada"/>
+    <fut:tieneAñoFin rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2024-05-17T15:30:00</fut:tieneAñoFin>
+    <fut:tieneAñoInicio rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2023-08-20T15:30:00</fut:tieneAñoInicio>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nf1d517b9e4bd4368abb9b157abb22ce9">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+    <rdf:first rdf:nodeID="N0001e17f30244ea887d254d6e2b57966"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#esPosicionDe">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#InverseFunctionalProperty"/>
+    <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+    <owl:inverseOf rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#tienePosicion"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Posicion"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Jugador"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#tieneJugadorRecibeTarjeta">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Tarjeta"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nbe2778c3cf224788802925f7746d41e9">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+    <rdf:first rdf:nodeID="N71ef27c6cb704a08bb78b0594940b9bc"/>
+    <rdf:rest rdf:nodeID="N831dde6b4bd24a3daaa45e4c687af9f3"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#tieneNombreEstadio">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Estadio"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#formaParteDe">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#TransitiveProperty"/>
+    <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Competicion"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Competicion"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#tieneDorsal">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Jugador"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#int"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nd4f60e78a182444b8254adc673a968cd">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#juegaContra"/>
+    <swrl:argument1 rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2/e"/>
+    <swrl:argument2 rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2/d"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N5241b753b28f47fb873c61a21822925d">
+    <rdf:first rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Clasificacion"/>
+    <rdf:rest rdf:nodeID="N5a342935d4e24788b98f119e24823ea9"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#tieneMarcadorVisitante">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Partido"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#int"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N55ea751a5dcf4c458ed30db325e68422">
+    <swrla:isRuleEnabled rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</swrla:isRuleEnabled>
+    <rdfs:comment></rdfs:comment>
+    <rdfs:label>Clasifica</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+    <swrl:body rdf:nodeID="N39bd6ac3687a4510bebde601e8207a9a"/>
+    <swrl:head rdf:nodeID="N712c9600537d43f09c611bc0543fae43"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nd3859524d8c04fcd88ede1545b4941f6">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+    <rdf:first rdf:nodeID="N835c931ab11444888005304ce2f42a10"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nef4fc986bc864668807f9298a9427c16">
+    <rdf:first rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Equipo"/>
+    <rdf:rest rdf:nodeID="N2e33f8959c9c4802b29182a6667b9075"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N7e1a3de9320d4c428061c86f235fc35c">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+    <rdf:first rdf:nodeID="N32a9a1d27d2346a3a1db3a30f09c3230"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#EventoPartido">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#tieneNacionalidad">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Persona"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#ganaCompeticion">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Equipo"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Competicion"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#tieneFechaPartido">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Partido"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#clasificaA">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+    <owl:inverseOf rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#tieneEntradaClasificacion"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#EntradaClasificacion"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Equipo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Amarilla_Mbappe">
+    <rdf:type rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Tarjeta"/>
+    <fut:tieneJugadorRecibeTarjeta rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Kylian Mbappe</fut:tieneJugadorRecibeTarjeta>
+    <fut:tieneTipoTarjeta rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Amarilla</fut:tieneTipoTarjeta>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ncd258d7980a4433ba45a61f0bf773a20">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+    <owl:members rdf:nodeID="N5241b753b28f47fb873c61a21822925d"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#tieneAsistidor">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Asistencia"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Na6252185af294484bfe96ad223c1ff60">
+    <swrla:isRuleEnabled rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</swrla:isRuleEnabled>
+    <rdfs:comment></rdfs:comment>
+    <rdfs:label>tieneJugador</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+    <swrl:body rdf:nodeID="N072ebbda953b4a679053a46294881404"/>
+    <swrl:head rdf:nodeID="N1fc081921e8748b2923d8a315eba22a1"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Camp_Nou">
+    <rdf:type rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Estadio"/>
+    <fut:albergaPartido rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Barsa_Madrid"/>
+    <fut:tieneCapacidad rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">99000</fut:tieneCapacidad>
+    <fut:tieneCiudad rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Barcelona</fut:tieneCiudad>
+    <fut:tieneNombreEstadio rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Camp Nou</fut:tieneNombreEstadio>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N919d8d23e9764463bd67aa1c09201df4">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#esMarcadoPor"/>
+    <swrl:argument1 rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2/g"/>
+    <swrl:argument2 rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2/j"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#tieneTipoTarjeta">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Tarjeta"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nef03b603764a41998524e3b942e1e0b8">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#esPosicionDe"/>
+    <swrl:argument1 rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2/p"/>
+    <swrl:argument2 rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2/j"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N6b6c1e2b63b74a33905a13b1e294c23d">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#esArbitradoPor"/>
+    <swrl:argument1 rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2/p"/>
+    <swrl:argument2 rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2/a"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N6b77caf73a6c42f7b739401f4028cf4a">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#esArbitradoPor"/>
+    <swrl:argument1 rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2/p"/>
+    <swrl:argument2 rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2/a"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Na1c678d325b44b6daeb26b9833f456bc">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#tieneJugador"/>
+    <swrl:argument1 rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2/e"/>
+    <swrl:argument2 rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2/j"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#tieneCiudad">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Estadio"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N75e4bd49fe9e4b768b19c32fa9b5b94f">
+    <swrla:isRuleEnabled rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</swrla:isRuleEnabled>
+    <rdfs:comment></rdfs:comment>
+    <rdfs:label>asiste2</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+    <swrl:body rdf:nodeID="Nce239e1d939f461d84e9e13854f5bf67"/>
+    <swrl:head rdf:nodeID="Nd3859524d8c04fcd88ede1545b4941f6"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N39bd6ac3687a4510bebde601e8207a9a">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+    <rdf:first rdf:nodeID="N04d5281336534579a55d68988da03f04"/>
+    <rdf:rest rdf:nodeID="N533601c6e3c24d799acd2b0970ab8c4a"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N94e2fcfd9bd64e11829c3c4a8dff231d">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#participaEn"/>
+    <swrl:argument1 rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2/e"/>
+    <swrl:argument2 rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2/comp"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Gol">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#EventoPartido"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Asis_Ramos">
+    <rdf:type rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Asistencia"/>
+    <fut:tieneAsistidor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Ramos</fut:tieneAsistidor>
+    <fut:esAsistidoPor rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Sergio_Ramos"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N472315df4f0a4baf88d29cb82c4f6bae">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#tieneJugador"/>
+    <swrl:argument1 rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2/e"/>
+    <swrl:argument2 rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2/j"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Arbitro">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Persona"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nb392130730154347ac73273dc29106df">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+    <rdf:first rdf:nodeID="N2fba7ac635874238be3ab5d3c1952dc6"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ne5b7d36a098646fc80f8215a06897498">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#esAsistidoPor"/>
+    <swrl:argument1 rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2/a"/>
+    <swrl:argument2 rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2/j"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N2c62294f6e584a02ac882b536ede171b">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#albergaPartido"/>
+    <swrl:argument1 rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2/e"/>
+    <swrl:argument2 rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2/p"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N3f2dc6eab41f4e40ace9077488c4e19f">
+    <swrla:isRuleEnabled rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</swrla:isRuleEnabled>
+    <rdfs:comment></rdfs:comment>
+    <rdfs:label>arbitra1</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+    <swrl:body rdf:nodeID="N1618701565cd423ea55249f992280b0a"/>
+    <swrl:head rdf:nodeID="Ne9f883f80fd747f0affdc53b31818b06"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Guardiola">
+    <rdf:type rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Entrenador"/>
+    <fut:tieneFechaNacimiento rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">1977-12-17T15:30:00</fut:tieneFechaNacimiento>
+    <fut:tieneNacionalidad rdf:datatype="http://www.w3.org/2001/XMLSchema#string">España</fut:tieneNacionalidad>
+    <fut:tieneNombre rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pep Guardiola</fut:tieneNombre>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Defensa">
+    <rdf:type rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Posicion"/>
+    <fut:esPosicionDe rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Sergio_Ramos"/>
+    <fut:tieneTipoPosicion rdf:datatype="http://www.w3.org/2001/XMLSchema#string">defensa</fut:tieneTipoPosicion>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nfe11fce5330840e4af61e2d6889e446d">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#juegaContra"/>
+    <swrl:argument1 rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2/e"/>
+    <swrl:argument2 rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2/d"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N42228a719114485eaddcb8ca0e014ac5">
+    <rdf:first rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Entrenador"/>
+    <rdf:rest rdf:nodeID="N3af6629e5efb45648a9f420e4f6a4831"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N8110698dd946480e85e3d011cc7d9670">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#marca"/>
+    <swrl:argument1 rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2/j"/>
+    <swrl:argument2 rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2/g"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Barcelona">
+    <rdf:type rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Equipo"/>
+    <fut:esDirigidoPor rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Guardiola"/>
+    <fut:ganaCompeticion rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Liga_Española"/>
+    <fut:tieneJugador rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Messi"/>
+    <fut:tieneCiudadSede rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Barcelona</fut:tieneCiudadSede>
+    <fut:tieneFechaFundacion rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">1903-12-17T15:30:00</fut:tieneFechaFundacion>
+    <fut:tieneNombreEquipo rdf:datatype="http://www.w3.org/2001/XMLSchema#string">FC Barcelona</fut:tieneNombreEquipo>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N3fa6fb01a88947b69bd79f4be2c3d257">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#juegaEn"/>
+    <swrl:argument1 rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2/j"/>
+    <swrl:argument2 rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2/e"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N237d2a0448ed4797836e2751ecb402ca">
+    <rdf:first rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Asistencia"/>
+    <rdf:rest rdf:nodeID="Ne0d708f0d7ef4614881c4236ebf91225"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N3ccdd21fdde747148b4325c44bed314c">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#esRecibidaPor"/>
+    <swrl:argument1 rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2/t"/>
+    <swrl:argument2 rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2/j"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#tieneJugador">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#InverseFunctionalProperty"/>
+    <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Equipo"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Jugador"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Jugador">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Persona"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Real_Madrid">
+    <rdf:type rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Equipo"/>
+    <fut:tieneJugador rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Sergio_Ramos"/>
+    <fut:tieneCiudadSede rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Madrid</fut:tieneCiudadSede>
+    <fut:tieneFechaFundacion rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">1902-12-17T15:30:00</fut:tieneFechaFundacion>
+    <fut:tieneNombreEquipo rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Real Madrid FC</fut:tieneNombreEquipo>
+    <fut:juegaContra rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Barcelona"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#tieneAñoFin">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Temporada"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Necc522bc83bf49cb844dc16ea0f36005">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#dirigeA"/>
+    <swrl:argument1 rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2/ent"/>
+    <swrl:argument2 rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2/eq"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2/ec">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#dirigeA">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+    <owl:inverseOf rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#esDirigidoPor"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Entrenador"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Equipo"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N083e3e12f1eb45ea95b5596ed903ee87">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#ganaCompeticion"/>
+    <swrl:argument1 rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2/e"/>
+    <swrl:argument2 rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2/c"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N75a55593be334354a526412e9a0311c6">
+    <rdf:first rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#EntradaClasificacion"/>
+    <rdf:rest rdf:nodeID="Nef4fc986bc864668807f9298a9427c16"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nc487d94d6ce74dc5b3234dcdbc5124ab">
+    <rdf:first rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Arbitro"/>
+    <rdf:rest rdf:nodeID="N42228a719114485eaddcb8ca0e014ac5"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N93dd3ae7fedd4eadb08d10859641b2cb">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#recibeTarjeta"/>
+    <swrl:argument1 rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2/j"/>
+    <swrl:argument2 rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2/t"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#tieneNumEquipos">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Competicion"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#int"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2/d">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Arbeloa">
+    <rdf:type rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Entrenador"/>
+    <fut:dirigeA rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Real_Madrid"/>
+    <fut:tieneFechaNacimiento rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">1984-12-17T15:30:00</fut:tieneFechaNacimiento>
+    <fut:tieneNacionalidad rdf:datatype="http://www.w3.org/2001/XMLSchema#string">España</fut:tieneNacionalidad>
+    <fut:tieneNombre rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Álvaro Arbeloa</fut:tieneNombre>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Centrocampista">
+    <rdf:type rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Posicion"/>
+    <fut:esPosicionDe rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Iniesta"/>
+    <fut:tieneTipoPosicion rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Centrocampista</fut:tieneTipoPosicion>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#tieneEntradaClasificacion">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Equipo"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#EntradaClasificacion"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N9a8b51ea4d864ab19fb2866cd07ad3b9">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#asiste"/>
+    <swrl:argument1 rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2/j"/>
+    <swrl:argument2 rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2/a"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N5c3fe41477bc4aa6bfa1aec4ea59bafd">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#dirigeA"/>
+    <swrl:argument1 rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2/ent"/>
+    <swrl:argument2 rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2/eq"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N3f698597a79347c0ad31e63d6b91707f">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+    <rdf:first rdf:nodeID="N93dd3ae7fedd4eadb08d10859641b2cb"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#arbitra">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+    <owl:inverseOf rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#esArbitradoPor"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Arbitro"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Partido"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nc9cc462dc8704535bd3108fa09ba260a">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#esDirigidoPor"/>
+    <swrl:argument1 rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2/eq"/>
+    <swrl:argument2 rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2/ent"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#tieneGolesAFavor">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#EntradaClasificacion"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#int"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N64bc9f55923f4ccc8291adc7b053ea3f">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#perteneceA"/>
+    <swrl:argument1 rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2/ec"/>
+    <swrl:argument2 rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2/c"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#tieneJornada">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Partido"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#int"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Tarjeta">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#EventoPartido"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#recibeTarjeta">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Jugador"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Tarjeta"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Na7cd5e446f9846a596dfbcd4f9466d91">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+    <rdf:first rdf:nodeID="Nd4f60e78a182444b8254adc673a968cd"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N6451a15ebc654dbf99f53e5495d7b115">
+    <rdf:first rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Partido"/>
+    <rdf:rest rdf:nodeID="N30a173e9acfd4f0ea4d252d90d6fea11"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N533601c6e3c24d799acd2b0970ab8c4a">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+    <rdf:first rdf:nodeID="N64bc9f55923f4ccc8291adc7b053ea3f"/>
+    <rdf:rest rdf:nodeID="N7e1a3de9320d4c428061c86f235fc35c"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#GolMbappe">
+    <rdf:type rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Gol"/>
+    <fut:tieneMarcador rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Mbappe</fut:tieneMarcador>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#marca">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Jugador"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Gol"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N835c931ab11444888005304ce2f42a10">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#asiste"/>
+    <swrl:argument1 rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2/j"/>
+    <swrl:argument2 rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2/a"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Asis_Iniesta">
+    <rdf:type rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Asistencia"/>
+    <fut:tieneAsistidor rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Iniesta</fut:tieneAsistidor>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Competicion">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#tieneMinuto">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#EventoPartido"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#EntradaClasificacion">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2/j">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#tienePartidosGanados">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#EntradaClasificacion"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#int"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N3af6629e5efb45648a9f420e4f6a4831">
+    <rdf:first rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Jugador"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N5a0afbd539f54a179cc463e0e59476ae">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+    <rdf:first rdf:nodeID="N3ccdd21fdde747148b4325c44bed314c"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Liga">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Competicion"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N26809ec17f4c4b98b678803614557076">
+    <rdf:first rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#EventoPartido"/>
+    <rdf:rest rdf:nodeID="N6451a15ebc654dbf99f53e5495d7b115"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nf4128bc4e8994750a4a2fff444f22fcf">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#recibeTarjeta"/>
+    <swrl:argument1 rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2/j"/>
+    <swrl:argument2 rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2/t"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ne6a608321e71480c94527bad02b53861">
+    <rdf:first rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Posicion"/>
+    <rdf:rest rdf:nodeID="N8b0331768ece4d61a0c4a7abf6bb8a4c"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Liga_Española">
+    <rdf:type rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Liga"/>
+    <fut:tieneNombreCompeticion rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Liga Española</fut:tieneNombreCompeticion>
+    <fut:tieneNumEquipos rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">20</fut:tieneNumEquipos>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N2e33f8959c9c4802b29182a6667b9075">
+    <rdf:first rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Estadio"/>
+    <rdf:rest rdf:nodeID="N26809ec17f4c4b98b678803614557076"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#tienePartidosEmpatados">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#EntradaClasificacion"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#int"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Clasificacion_Liga">
+    <rdf:type rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Clasificacion"/>
+    <fut:clasificacionEsDe rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Liga_Española"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N05ca1e8ac63e47cf977b1870b3ae9954">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+    <rdf:first rdf:nodeID="N5c3fe41477bc4aa6bfa1aec4ea59bafd"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2/comp">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ne5d8f0ec92b343fea769589816a5aea8">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+    <rdf:first rdf:nodeID="Nf4128bc4e8994750a4a2fff444f22fcf"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#tieneInfractor">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Tarjeta"/>
+    <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#tieneAñoInicio">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Temporada"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N315978ae37364c2b986d2394ac7bd804">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+    <rdf:first rdf:nodeID="N9a8b51ea4d864ab19fb2866cd07ad3b9"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N712c9600537d43f09c611bc0543fae43">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+    <rdf:first rdf:nodeID="N94e2fcfd9bd64e11829c3c4a8dff231d"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N62da2a16a3424576b37af096c87de1d2">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+    <rdf:first rdf:nodeID="Nfe11fce5330840e4af61e2d6889e446d"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ne0d708f0d7ef4614881c4236ebf91225">
+    <rdf:first rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Gol"/>
+    <rdf:rest rdf:nodeID="N5c5dbd3733a943d4ba88ebf768f7b0b0"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2/ent">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2/eq">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://swrl.stanford.edu/ontologies/3.3/swrla.owl#isRuleEnabled">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N2373e78ce2ab4ee1b607fb5b6c0d0ddc">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+    <rdf:first rdf:nodeID="N083e3e12f1eb45ea95b5596ed903ee87"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nd097db8ef77e4f97842f96f0245293c7">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+    <rdf:first rdf:nodeID="Nbf4b1deede1147199f37e1a7c1e6462d"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N84a698a76fe740c7ba3a6c4ba82187ed">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#arbitra"/>
+    <swrl:argument1 rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2/a"/>
+    <swrl:argument2 rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2/p"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2/a">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N30a173e9acfd4f0ea4d252d90d6fea11">
+    <rdf:first rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Persona"/>
+    <rdf:rest rdf:nodeID="Ne6a608321e71480c94527bad02b53861"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2/p">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Clasificacion">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#sacaTarjeta">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2/t">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N87cd3d4919214b98b8f53b3d5011f1f8">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+    <rdf:first rdf:nodeID="N24425874cb6941bca4f23eaf805f0b7a"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N5e6021598fcd4c428159a3ddb841f429">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#seDisputaEn"/>
+    <swrl:argument1 rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2/p"/>
+    <swrl:argument2 rdf:resource="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2/e"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2/c">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2/e">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Partido">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nce239e1d939f461d84e9e13854f5bf67">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+    <rdf:first rdf:nodeID="N1a4c61a288d84822b31e89f798290619"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/pcvip/ontologies/2026/2/untitled-ontology-2#Temporada">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ndca35bbd6b4c41ffbbbe1dc6bf01d468">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+    <owl:members rdf:nodeID="N237d2a0448ed4797836e2751ecb402ca"/>
+  </rdf:Description>
+</rdf:RDF>
